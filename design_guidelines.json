@@ -1,0 +1,133 @@
+{
+  "identity": {
+    "name": "Pensione Pizzeria Ristorante Toscana",
+    "tone": "Warm, Authentic, Elegant, Traditional, Welcoming",
+    "audience": "Local families, couples, foodies, delivery seekers",
+    "theme_mode": "light",
+    "keywords": ["Tuscany", "Rustic", "Homemade", "Warmth", "Tradition"]
+  },
+  "typography": {
+    "font_family_heading": "Playfair Display, serif",
+    "font_family_body": "Mulish, sans-serif",
+    "font_family_accent": "Dancing Script, cursive",
+    "scaling": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-[1.1]",
+      "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "body": "text-base md:text-lg leading-relaxed text-stone-700",
+      "caption": "text-sm tracking-widest uppercase font-semibold text-stone-500"
+    },
+    "imports": [
+      "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Dancing+Script:wght@400..700&display=swap"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#9B2226",
+        "foreground": "#FFFFFF",
+        "description": "Tuscan Red - Used for CTAs, highlights, and passion"
+      },
+      "secondary": {
+        "DEFAULT": "#588157",
+        "foreground": "#FFFFFF",
+        "description": "Olive Green - Used for vegetarian options, freshness"
+      },
+      "accent": {
+        "DEFAULT": "#D4A373",
+        "foreground": "#2D241E",
+        "description": "Bronze Gold - Used for decorative elements, stars, borders"
+      },
+      "background": {
+        "DEFAULT": "#FDFCF8",
+        "alt": "#F4EFE6",
+        "description": "Warm Bone/Cream - Main background"
+      },
+      "foreground": {
+        "DEFAULT": "#2D241E",
+        "muted": "#5C5552",
+        "description": "Espresso Brown - Text color, never pure black"
+      }
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(to bottom, rgba(45, 36, 30, 0.4), rgba(45, 36, 30, 0.1))",
+      "gold_shimmer": "linear-gradient(45deg, #D4A373, #E9C496, #D4A373)"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-20 md:py-32",
+    "grid_system": "Bento Grid Mode A (Asymmetric) for Gallery/Menu Highlights",
+    "visual_enhancers": {
+      "borders": "1px solid rgba(212, 163, 115, 0.3)",
+      "shadows": "0 20px 40px -10px rgba(45, 36, 30, 0.1)",
+      "radius": "rounded-xl",
+      "texture": "subtle paper grain overlay opacity-50"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#9B2226] text-white hover:bg-[#7D1B1E] rounded-full px-8 py-3 transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5 font-medium tracking-wide",
+      "outline": "border-2 border-[#9B2226] text-[#9B2226] hover:bg-[#9B2226] hover:text-white rounded-full px-8 py-3 transition-all duration-300 font-medium",
+      "ghost": "text-[#2D241E] hover:text-[#9B2226] hover:bg-[#9B2226]/10 px-6 py-2 rounded-lg transition-colors font-medium"
+    },
+    "cards": {
+      "menu_item": "bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-[#D4A373]/20 flex flex-col md:flex-row gap-4 items-start md:items-center group",
+      "feature": "bg-[#F4EFE6] p-8 rounded-2xl text-center border border-transparent hover:border-[#D4A373]/50 transition-colors"
+    },
+    "navigation": {
+      "wrapper": "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+      "scrolled": "bg-[#FDFCF8]/90 backdrop-blur-md shadow-sm py-4",
+      "transparent": "bg-transparent py-6"
+    }
+  },
+  "images": {
+    "logo": "https://customer-assets.emergentagent.com/job_7c13fc66-6633-4f62-9c84-5285e3fa129c/artifacts/ki0ry08h_logo.png",
+    "hero_bg": "https://images.unsplash.com/photo-1761116184178-a3ab36cdbf46?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "placeholders": {
+      "pizza": "https://images.unsplash.com/photo-1751200884901-c1c6f43ae1d6?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "pasta": "https://images.pexels.com/photos/28936956/pexels-photo-28936956.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "interior": "https://images.unsplash.com/photo-1743793055911-52e19beba5d8?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "vibes": "https://images.pexels.com/photos/3570071/pexels-photo-3570071.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  },
+  "content_structure": {
+    "nav_links": [
+      { "label": "Domov", "href": "#hero" },
+      { "label": "Menu", "href": "#menu" },
+      { "label": "Obedové Menu", "href": "#daily-menu" },
+      { "label": "Donáška", "href": "#delivery" },
+      { "label": "Kontakt", "href": "#contact" }
+    ],
+    "contact_info": {
+      "phone": ["0917 105 153", "0902 065 265"],
+      "email": "info@pizzeriatoscana.sk",
+      "address": "Dolnozoborská 70, Nitra 94901",
+      "hours": "Pondelok – Nedeľa 10:00 – 22:00"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' for icons.",
+    "Install 'framer-motion' for elegant entrances.",
+    "Use 'react-i18next' or simple state for SK/EN language switching.",
+    "Implement a sticky header that changes style on scroll.",
+    "The Daily Menu section should look like a printed card pinned to a board.",
+    "Use the 'Bento' grid for the 'Why Choose Us' or 'Gallery' section.",
+    "The Pizza/Pasta sections should be 'Tabs' component (Shadcn) styled creatively.",
+    "Map section must be wide and accessible.",
+    "Ensure 'data-testid' attributes are on all buttons and inputs.",
+    "Use the provided colors to create a custom Tailwind theme extension.",
+    "Do not use generic gray backgrounds; use the warm bone/cream colors."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories = main agent will use placeholder text which is FORBIDDEN"
+  ]
+}
